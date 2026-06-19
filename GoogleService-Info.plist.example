@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN">
+<plist version="1.0">
+<dict>
+    <key>CLIENT_ID</key>
+    <string>SEU_CLIENT_ID_AQUI</string>
+    <key>BUNDLE_ID</key>
+    <string>br.com.aguiabranca.AguiaBrancaApp</string>
+    <key>PROJECT_ID</key>
+    <string>SEU_PROJECT_ID_AQUI</string>
+    <key>STORAGE_BUCKET</key>
+    <string>SEU_STORAGE_BUCKET_AQUI</string>
+    <key>GCM_SENDER_ID</key>
+    <string>SEU_SENDER_ID_AQUI</string>
+    <key>GOOGLE_APP_ID</key>
+    <string>SEU_APP_ID_AQUI</string>
+    <key>API_KEY</key>
+    <string>SUA_API_KEY_AQUI</string>
+</dict>
+</plist>
